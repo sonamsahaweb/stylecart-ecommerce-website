@@ -112,17 +112,18 @@ nav a:hover {
 }
 
 .product-card {
-    background: white;
-    width: 260px;
-    padding: 28px 22px;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: 0.3s;
+    background: #ffffff;
+    width: 280px;
+    padding: 22px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f5e5ed;
 }
 
 .product-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(192,38,112,0.15);
+    box-shadow: 0 14px 30px rgba(192, 38, 112, 0.15);
 }
 
 .product-image {
