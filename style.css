@@ -223,3 +223,39 @@ footer {
         max-width: 320px;
     }
 }
+
+#contact {
+    padding: 70px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #fce4ec, #fff0f6);
+    margin: 30px 5%;
+    border-radius: 25px;
+}
+
+#contact h2 {
+    color: #762348;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#contact > p {
+    color: #59414c;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.contact-info {
+    background: #ffffff;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info p {
+    color: #762348;
+    font-size: 17px;
+    margin: 12px 0;
+}
