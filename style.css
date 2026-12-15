@@ -169,19 +169,26 @@ nav a:hover {
 }
 
 #about {
-    padding: 55px 7%;
+    padding: 75px 8%;
     text-align: center;
-    background: #fce4ec;
+    background: linear-gradient(135deg, #fff0f6, #fce4ec);
+    border-radius: 25px;
+    margin: 30px 5%;
 }
 
 #about h2 {
     color: #762348;
-    font-size: 30px;
-    margin-bottom: 15px;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 20px;
 }
 
 #about p {
-    font-size: 17px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #59414c;
+    max-width: 750px;
+    margin: auto;
 }
 
 footer {
